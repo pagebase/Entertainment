@@ -35,3 +35,4 @@
 | [Avengers: Doomsday](https://youtu.be/irVNGjRFZGk)                                     |             |
 | [JUMANJI: OPEN WORLD](https://youtu.be/zhApeaHMvfs)                                    |             |
 | [Dune: Part Three](https://youtu.be/uJqaGLmZpGo)                                       |             |
+| [Odyssey](https://youtu.be/f_bKjZeJBBI?si=bqBh5zi2z1dIkkbz)                            |             |
